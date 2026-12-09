@@ -34,3 +34,162 @@
             scroll-behavior: smooth;
         }
 
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Cinzel:wght@400;700;900&family=Press+Start+2P&family=VT323&family=Bangers&family=Orbitron:wght@400;700;900&family=Kanit:wght@600;800&family=Share+Tech+Mono&family=Roboto:wght@400;700;900&display=swap');
+        
+        body {
+            background-color: #0f0f11;
+            color: #f3f4f6;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #18181b; }
+        ::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ef4444; }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .table-container { 
+            overflow-x: auto; 
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .hour-row:hover {
+            background-color: rgba(239, 68, 68, 0.05);
+            transition: background-color 0.2s ease;
+        }
+
+        /* Fuentes personalizadas */
+        .adventure-font { font-family: 'Cinzel', serif; letter-spacing: 0.05em; text-shadow: 1px 1px 2px rgba(0,0,0,0.8); color: #e2e8f0; }
+        .adventure-red-font { font-family: 'Cinzel', serif; font-weight: 700; color: #ef4444; text-shadow: 1px 1px 2px #000; }
+        .history-font { font-family: 'Cinzel', serif; font-weight: 700; font-size: 0.85rem; color: #d4af37; text-transform: uppercase; letter-spacing: 1px; text-shadow: 1px 1px 3px rgba(0,0,0,0.9); }
+        .dragon-font { font-family: 'Cinzel', serif; font-weight: 900; font-size: 0.85rem; background: linear-gradient(to bottom, #ff4d00, #ff9900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-transform: uppercase; letter-spacing: 1px; filter: drop-shadow(0 0 2px rgba(255, 77, 0, 0.8)); }
+        .doctor-who-font { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 0.8rem; color: #00f2ff; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 0 8px rgba(0, 242, 255, 0.8); line-height: 1.2; }
+        .minecraft-font { font-family: 'Press Start 2P', cursive; font-size: 0.6rem; line-height: 1.2; text-shadow: 2px 2px 0px #000; color: #4ade80; }
+        .retro-font { font-family: 'VT323', monospace; font-size: 1.15rem; text-transform: uppercase; color: #fbbf24; }
+        .happy-wheels-blue-font { font-family: 'Bangers', system-ui; font-size: 1.1rem; letter-spacing: 0.05em; text-shadow: 2px 2px 0px #000000; color: #3b82f6; }
+        .kick-font { font-family: 'Inter', sans-serif; font-weight: 900; text-transform: uppercase; color: #53fc18; text-shadow: 0px 0px 8px rgba(83, 252, 24, 0.4); letter-spacing: -1px; }
+        .it-font { font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; color: #00ff41; text-shadow: 0 0 5px rgba(0, 255, 65, 0.5); line-height: 1.2; }
+        .youtube-clips-font { font-family: 'Roboto', sans-serif; font-weight: 900; font-size: 0.75rem; text-transform: uppercase; color: #ffffff; background-color: #ff0000; padding: 2px 8px; border-radius: 4px; box-shadow: 2px 2px 0px #000; display: inline-block; }
+        .star-wars-font { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 0.75rem; color: #FFE81F; text-transform: uppercase; letter-spacing: 1px; text-shadow: 2px 2px 0px #000; line-height: 1.1; }
+
+
+          #horario-secreto h2{color: white;
+          font-size: 30px;
+         text-align: center;
+         font-family: 'Orbitron', sans-serif;}
+        table { width: 100%; border-collapse: collapse; margin-top: 20px;
+        border-radius: 10px; }
+
+       th { background-color: #1f1f1f;
+        border-radius: 10px; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: center;
+        border-radius: 10px; }
+
+          div.horarioSecreto #horario-secreto { display: none; }
+
+        button{background-color: black;}
+        #Dias{font-family: 'Kanit', sans-serif;
+        font-weight: 600; /* Un peso medio-grueso para que resalte */
+        Color:rgb(211, 40, 40);
+        background-color: #1f1f1f;}
+        .Hora{background-color: #080707;
+            font-size:20px;
+            color:#fff;
+            font-family: 'VT323', monospace;}
+        .Dormir{background-color: rgb(27, 8, 44);
+        Color:yellow;
+        font-size:15px;
+       font-family: 'Comfortaa', cursive;}
+       .Despertar{font-family: 'Comfortaa', cursive;
+        background-color: rgb(29, 240, 240);
+       Color:rgb(25, 9, 92);
+       }
+       .Ducha{font-family: 'Pacifico', cursive;
+       background-color: #0e745a;
+       color: red;}
+       .Ejercicio{font-family: 'Kanit', sans-serif;
+       background-color: #251b1b;
+       Color:rgb(138, 138, 255);}
+       .EditarVideos{font-family: 'Montserrat', sans-serif;
+        font-weight: 900;
+        background-color: rgb(104, 36, 36);
+        Color:White;}
+        .Guion{font-family: 'Roboto', sans-serif;
+         background-color: #28a832;
+        Color:rgb(92, 60, 92);}
+        .Watppad{font-family: 'Merriweather', serif;
+         Color:orange;
+        background-color: #47a54f;}
+        .PDF{font-family: 'Playfair Display', serif;
+         background-color: #241515;
+        color:red;}
+        #Conocete{font-family: 'Cormorant Garamond', serif;
+        font-style: italic; /* El estilo itálico aquí le da un toque humano y personal */
+        background-color: #5f9fff;
+        Color:rgb(6, 56, 6)}
+        #Comer{font-family: 'Baloo 2', cursive;
+        background-color: #091a33;
+        Color:yellow;}
+        .StreamDeck{font-family: 'Share Tech', sans-serif;
+        font-size: 20px;
+       Color:rgb(92, 11, 11);
+       background-color: #fff9f9;}
+       .Twitch{font-family: 'Inter', sans-serif; 
+         font-weight: 700; /* Twitch suele usar pesos medios-gruesos */
+        background-color: #9146FF; /* El icónico color "Twitch Purple" */
+         color: #ffffff;
+            text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-radius: 4px;
+}
+        
+    .OBS{font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    
+    /* Colores típicos de la interfaz oscura de OBS */
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    
+    /* Detalles técnicos */
+    border: 1px solid #333333;
+    text-align: left;
+    padding: 8px;
+    font-size: 0.9rem;}
+
+    #Paseo{font-family: 'Montserrat', sans-serif;
+        font-weight: 200;
+        letter-spacing: 3px; /* El extra de espacio aporta esa sensación de libertad */
+         background-color: #067e10;
+        Color:white; }
+    #Cenar{font-family: 'Caveat', cursive;
+        font-weight: 400;
+       background-color: #051f3a;
+            color:#3df54d}
+    .Kick{font-family: 'Montserrat', sans-serif;
+            font-weight: 800; /* ExtraBold: para que tenga el impacto de la marca */
+            text-transform: uppercase;
+            letter-spacing: -1px; /* Un espaciado ligeramente cerrado le da ese toque moderno */
+          background-color: #295500;
+          color:white;}
+    .Web{font-family: 'Inter', sans-serif;
+        font-weight: 700;
+       background-color: #000;
+      color:yellow;}
+    div.Anual {text-align: center;}
+    div.Anual a{background-color: black;
+        color: #000;
+        text-decoration: none;
+    border-radius: 15px;
+    border:rgb(6, 56, 6) 10px;
+    }
+       
+       
+
+    
+
+        

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horarios Detallados - PedroGames</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+          div.Secreto {text-align: center;
+        background-color: black;}
+        div.Secreto a{color: black;}
+        
+    </style>
+   
+</head>
+<body id="top" class="bg-neutral-950 text-neutral-100 min-h-screen flex flex-col justify-between">
+
+    <nav class="sticky top-0 z-50 bg-neutral-900/95 backdrop-blur-md shadow-xl border-b border-neutral-800">
+        <div class="container mx-auto max-w-7xl px-4 py-3 flex flex-col sm:flex-row justify-between items-center gap-3">
+            <a href="index.html#top" class="text-base font-bold text-white tracking-wide hover:text-red-500 transition-colors">
+                PedroGames <span class="text-yellow-400 font-normal text-sm">Tu canal para ser feliz</span>
+            </a>
+            
+            <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-sm font-semibold">
+                <a href="index.html#mi-historia" class="text-neutral-300 hover:text-red-500 transition-colors">Mi Historia</a>
+                <a href="index.html#redes-y-mas" class="text-neutral-300 hover:text-red-500 transition-colors">Redes y Más</a>
+                <a href="index.html#normas" class="text-neutral-300 hover:text-red-500 transition-colors">Normas</a>
+                <a href="index.html#mis-proyectos" class="text-neutral-300 hover:text-red-500 transition-colors">Mis Proyectos</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 max-w-7xl flex-grow">
+        <header class="text-center mb-12">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-wider mb-2">
+                Horario <span class="text-red-500">Completo</span>
+            </h1>
+            <p class="text-neutral-400 text-sm sm:text-base">Tu canal para ser feliz — Planificación de Lunes a Domingo (24 Horas)</p>
+        </header>
+
+        <div class="grid grid-cols-1 gap-12">
+            
+            <!-- 1. DIRECTOS YOUTUBE -->
+            <section class="bg-neutral-900/60 rounded-2xl border border-neutral-800 overflow-hidden shadow-2xl">
+                <div class="bg-gradient-to-r from-red-950 via-red-900 to-red-950 p-4 border-b border-red-800/60 flex items-center justify-between">
+                    <h3 class="text-lg sm:text-xl font-black text-white uppercase tracking-widest flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-red-500 animate-pulse"></span> Directos Youtube
+                    </h3>
+                </div>
+                <div class="table-container max-h-[420px] overflow-y-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <thead class="sticky top-0 bg-neutral-900 z-10 text-emerald-400 uppercase tracking-wider text-xs">
+                            <tr>
+                                <th class="p-3.5 border-b border-r border-neutral-800 text-center w-20">Hora</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Lun</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mar</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mié</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Jue</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Vie</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Sáb</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Dom</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-neutral-800/60">
+                            <!-- Horas 00:00 a 09:00 -->
+                            <script>
+                                // Generación limpia de horas vacías u horas programadas
+                                const horas = ['00:00','01:00','02:00','03:00','04:00','05:00','06:00','07:00','08:00','09:00','10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00','21:00','22:00','23:00'];
+                            </script>
+                            <!-- Fila de ejemplo 10:00 - 12:00 Star Wars -->
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">10:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font"> No se sabe de momento</span></td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font"> No se sabe de Momento</span></td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">11:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font">No se sabe de Momento</span></td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font">No se sabe de Momento</span></td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">12:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font">No se sabe de Momento</span></td>
+                                <td class="p-3.5 text-center"><span class="star-wars-font">No se sabe de Momento</span></td>
+                            </tr>
+                            <!-- Rellenando resto de horas vacías de forma resumida y limpia -->
+                            <script>
+                                const restHours = ['00:00','01:00','02:00','03:00','04:00','05:00','06:00','07:00','08:00','09:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00','21:00','22:00','23:00'];
+                                restHours.forEach(h => {
+                                    document.write(`
+                                        <tr class="hour-row">
+                                            <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">${h}</td>
+                                            <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                        </tr>
+                                    `);
+                                });
+                            </script>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 2. VIDEOS YOUTUBE -->
+            <section class="bg-neutral-900/60 rounded-2xl border border-neutral-800 overflow-hidden shadow-2xl">
+                <div class="bg-gradient-to-r from-blue-950 via-blue-900 to-blue-950 p-4 border-b border-blue-800/60 flex items-center justify-between">
+                    <h3 class="text-lg sm:text-xl font-black text-white uppercase tracking-widest flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-blue-500"></span> Videos Youtube
+                    </h3>
+                </div>
+                <div class="table-container max-h-[420px] overflow-y-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <thead class="sticky top-0 bg-neutral-900 z-10 text-emerald-400 uppercase tracking-wider text-xs">
+                            <tr>
+                                <th class="p-3.5 border-b border-r border-neutral-800 text-center w-20">Hora</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Lun</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mar</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mié</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Jue</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Vie</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Sáb</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Dom</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-neutral-800/60">
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">13:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="happy-wheels-blue-font">Happy Wilps</span></td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">17:00</td>
+                                <td class="p-3.5 text-center"><span class="adventure-red-font">DiosesMC</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="adventure-red-font">DiosesMC</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="adventure-red-font">DiosesMC</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">19:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="minecraft-font">Teardown</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="minecraft-font">Teardown</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="minecraft-font">Teardown</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">20:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="retro-font">Juegos Random</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 3. STREAMS KICK -->
+            <section class="bg-neutral-900/60 rounded-2xl border border-neutral-800 overflow-hidden shadow-2xl">
+                <div class="bg-gradient-to-r from-emerald-950 via-emerald-900 to-emerald-950 p-4 border-b border-emerald-800/60 flex items-center justify-between">
+                    <h3 class="text-lg sm:text-xl font-black text-white uppercase tracking-widest flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-emerald-500"></span> Streams Kick
+                    </h3>
+                </div>
+                <div class="table-container max-h-[420px] overflow-y-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <thead class="sticky top-0 bg-neutral-900 z-10 text-emerald-400 uppercase tracking-wider text-xs">
+                            <tr>
+                                <th class="p-3.5 border-b border-r border-neutral-800 text-center w-20">Hora</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Lun</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mar</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mié</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Jue</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Vie</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Sáb</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Dom</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-neutral-800/60">
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">17:00</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">18:00</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                               <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">19:00</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                               <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">20:00</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center bg-emerald-950/40"><span class="kick-font">Directo de Kick</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. VIDEOS CANALES SECUNDARIOS -->
+            <section class="bg-neutral-900/60 rounded-2xl border border-neutral-800 overflow-hidden shadow-2xl">
+                <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 p-4 border-b border-slate-700/60 flex items-center justify-between">
+                    <h3 class="text-lg sm:text-xl font-black text-white uppercase tracking-widest flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-amber-400"></span> Videos de Canales Secundarios
+                    </h3>
+                </div>
+                <div class="table-container max-h-[420px] overflow-y-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <thead class="sticky top-0 bg-neutral-900 z-10 text-emerald-400 uppercase tracking-wider text-xs">
+                            <tr>
+                                <th class="p-3.5 border-b border-r border-neutral-800 text-center w-20">Hora</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Lun</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mar</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Mié</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Jue</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center">Vie</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center text-yellow-400">Sáb</th>
+                                <th class="p-3.5 border-b border-neutral-800 text-center text-yellow-400">Dom</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-neutral-800/60">
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">10:00</td>
+                                <td class="p-3.5 text-center"><span class="it-font">Informatica T1 - El Arca del conocimiento</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="it-font">Informatica T1 - El Arca del conocimiento</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="it-font">Informatica T1 - El Arca del conocimiento</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">13:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="youtube-clips-font">Clips- PedroGamesClips</span></td>
+                                <td class="p-3.5 text-center"><span class="youtube-clips-font">Clips- PedroGamesClips</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">16:00</td>
+                                <td class="p-3.5 text-center"><span class="history-font">La era de la historia - T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="history-font">La era de la historia - T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="history-font">La era de la historia - T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">20:00</td>
+                                <td class="p-3.5 text-center"><span class="doctor-who-font">El señor del tiempo - huyendo de galifrey -T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="doctor-who-font">El señor del tiempo - huyendo de galifrey -T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="doctor-who-font">El señor del tiempo - huyendo de galifrey -T1</span></td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                            </tr>
+                            <tr class="hour-row">
+                                <td class="p-3.5 font-bold bg-neutral-900/90 sticky left-0 border-r border-neutral-800 text-center text-neutral-400">22:00</td>
+                                <td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td><td class="p-3.5 text-center text-neutral-600">-</td>
+                                <td class="p-3.5 text-center"><span class="dragon-font">Disco 1 - El secreto del dragon</span></td>
+                                <td class="p-3.5 text-center"><span class="dragon-font">Disco 1 - El secreto del dragon</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <br>
+
+             <!-- boton secreto -->
+         <div class="Secreto">
+                <a href="HorarioPrivado.html">
+                   <button> BotonSecreto</button>
+                </a>
+
+
+            </div>  
+         
+
+
+
+
+        <!-- Botón de retorno -->
+        <div class="text-center mt-16">
+            <a href="index.html" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-110 shadow-lg">
+                Volver a la Página Principal
+            </a>
+        </div>
+      
+    </main>
+
+    <footer class="text-center py-8 text-neutral-500 text-xs sm:text-sm border-t border-neutral-900 mt-12">
+        <p>&copy; 2025 PedroGames. Cronograma oficial detallado.</p>
+    </footer>
+
+</body>
+</html>
