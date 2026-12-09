@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Horarios Detallados - PedroGames</title>
+
+    <!-- Incluyendo Tailwind CSS para un diseño moderno y responsive -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="PedroGames.css">
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Cinzel:wght@400;700;900&family=Press+Start+2P&family=VT323&family=Bangers&family=Orbitron:wght@400;700;900&family=Kanit:wght@600;800&family=Share+Tech+Mono&family=Roboto:wght@900&display=swap');
+
+       
+
+        body {
+
+            font-family: 'Inter', sans-serif;
+
+            background-color: #000000;
+
+            color: #d1d5db;
+
+        }
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+         div#BotonSecreto {text-align: center;}
+         div#BotonSecreto button{color: #000;}
+          div.horarioSecreto{ background-color: Black; color: #fff; font-family: sans-serif; padding: 20px; }
+            
+          #horario-secreto h2{color: white;
+          font-size: 30px;
+         text-align: center;
+         font-family: 'Orbitron', sans-serif;}
+        table { width: 100%; border-collapse: collapse; margin-top: 20px;
+        border-radius: 10px; }
+
+       th { background-color: #1f1f1f;
+        border-radius: 10px; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: center;
+        border-radius: 10px; }
+
+          
+
+       
+           
+
+
+
+    </style>
+
+</head>
+
+<body id="top" class="bg-black text-gray-200">
+
+
+
+    <!-- Menú de Navegación Fijo -->
+
+    <nav class="sticky top-0 z-50 bg-neutral-900 bg-opacity-95 backdrop-blur-sm shadow-lg p-4 mb-8 border-b border-neutral-800">
+
+        <div class="container mx-auto max-w-7xl flex justify-between items-center">
+
+            <a href="Index.html" class="text-sm md:text-base font-bold text-white transition-colors duration-300">
+
+                PedroGames <span class="text-yellow-400">Tu canal para ser feliz</span>
+
+            </a>
+
+           
+
+            <div class="flex space-x-4 md:space-x-8">
+
+                <a href="index.html#mi-historia" class="text-white hover:text-red-500 font-bold text-sm md:text-base transition-colors duration-300">Mi Historia</a>
+
+                <a href="index.html#redes-y-mas" class="text-white hover:text-red-500 font-bold text-sm md:text-base transition-colors duration-300">Redes y Más</a>
+
+                <a href="index.html#normas" class="text-white hover:text-red-500 font-bold text-sm md:text-base transition-colors duration-300">Normas</a>
+
+                <a href="index.html#mis-proyectos" class="text-white hover:text-red-500 font-bold text-sm md:text-base transition-colors duration-300">Mis Proyectos</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <div class="container mx-auto px-4 py-8 max-w-7xl">
+
+        <!-- Encabezado de la página -->
+
+        <header class="text-center mb-12">
+
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">Cronograma <span class="text-red-500">Privado de Pedro de vida</span></h1>
+
+            <p class="text-gray-400 text-lg">Aqui no puedes pasar es mi horario privado no se si encotraste el boton</p>
+
+        </header>
+
+    </div>
+    <div id="BotonSecreto">
+    <button onclick="acceder()">Acceder a la zona restringida</button>
+</div>
+
+    <div class="horarioSecreto">    
+        
+        <div id="horario-secreto" style="display: none;">
+
+         <h2>Mi Planificación Semanal</h2>
+         <p>Aun en desarrollo devido a que estamos cambiando el horario</p>
+
+            <table>
+
+                <thead id="Dias">
+
+                    <tr>
+
+                        <th>Horas</th>
+
+                        <th>Lunes</th>
+
+                        <th>Martes</th>
+
+                        <th>Miércoles</th>
+
+                        <th>Jueves</th>
+
+                        <th>Viernes</th>
+
+                        <th>Sábado</th>
+
+                        <th>Domingo</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr class="Dormir">
+                        <td Class="Hora">0:00 - 1:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Dormir">
+                        <td Class="Hora">1:00 - 2:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Dormir">
+                        <td Class="Hora">2:00 - 3:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Dormir">
+                        <td Class="Hora">3:00 - 4:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Dormir">
+                        <td Class="Hora">4:00 - 5:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Dormir">
+                        <td Class="Hora">5:00 - 6:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>    
+                    <tr class="Dormir">
+                        <td Class="Hora">6:00 - 7:00</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                        <td>dormir</td>
+                    </tr>
+                    <tr class="Despertar">
+                        <td Class="Hora">7:00 - 8:00</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                        <td>Levantarse</td>
+                    </tr>
+                    <tr class="Ducha">
+                        <td Class="Hora">8:00 - 9:00</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                        <td>Ducharse</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">9:00 - 10:00</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td Class="EditarVideos">Editar Video</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td Class="EditarVideos">Editar Videos</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td class="Web">Web</td>
+                        <td class="Web">Web</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">10:00 - 11:00</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td class="Guion">Hacer Guiones Proximos videos</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td Class="Guion">Hacer Guiones de Proximos videos</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td class="Web">Web</td>
+                        <td class="Web">Web</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">11:00- 12:00</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td Class="PDF">PDF</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td Class="PDF">PDF</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td class="Web">Web</td>
+                        <td class="Web">Web</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">12:00 - 13:00</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td Class="PDF">PDF</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td Class="PDF">PDF</td>
+                        <td Class="Watppad">wattpad</td>
+                        <td class="Web">Web</td>
+                        <td class="Web">Web</td>
+                    </tr>
+                    <tr id="Conocete">
+                        <td Class="Hora">13:00 - 14:00</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                        <td>Conocete a ti mismo</td>
+                    </tr>
+                    <tr id="Comer">
+                        <td Class="Hora">14:00 - 15:00</td>
+                        <td Colspan="7">A COMER</td>
+                    </tr>
+                    <tr Class="StreamDeck">
+                        <td Class="Hora">15:00 - 16:00</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                    </tr>
+                    <tr class="StreamDeck">
+                        <td Class="Hora">16:00 - 17:00</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                        <td>Streamdeck</td>
+                    <tr>
+                        <td Class="Hora">17:00 - 18:00</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">OBS Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">Obs Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="EditarVideos">Editar Videos</td>
+                        <td Class="EditarVideos">Editar Videos</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">18:00 - 19:00</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">OBS Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">Obs Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">19:00 - 20:00</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">OBS Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="OBS">Obs Configurar</td>
+                        <td Class="Kick">Directo Kick</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                        <td Class="Ejercicio">Hacer Ejercicio</td>
+                    </tr>
+                    <tr id="Paseo">
+                        <td Class="Hora">20:00 - 21:00</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                        <td>Paseo</td>
+                    </tr>
+                    <tr id="Cenar">
+                        <td Class="Hora">21:00 - 22:00</td>
+                        <td colspan="8">A Cenar</td>
+                        
+                    </tr>
+                    <tr>
+                        <td Class="Hora">22:00 - 23:00</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td Class="Hora">23:00 - 0:00</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                 </tbody>
+
+         </table>
+
+    </div>
+   
+   <div id="BotonSecreto">
+        <button onclick="acceder()">Acceder a la zona restringida</button>
+    </div>
+    
+    <div class="Anual">
+            <a href="https://calendar.google.com/calendar/u/0/r/month/2026/6/1?pli=1" >
+                Calendario Anual
+            </a>
+    </div>
+
+   <script>
+        function acceder() {
+            // Pedimos la contraseña
+            const pass = prompt("Introduce la clave:");
+        
+            // Comprobamos la contraseña
+            if (pass === "PedroGames") {
+            // Si es correcta, mostramos el horario
+            document.getElementById('horario-secreto').style.display = 'block';
+            // Opcional: ocultamos el botón una vez que ya entraste
+            document.getElementById('BotonSecreto').style.display = 'none';
+            } else {
+            // Si falla, no hacemos nada o avisamos
+            alert("Acceso denegado");
+        }
+    }
+</script>
+
+
+
+
+   
+
+
+
+
+
+    </div>
+
+   
+
+
+
+</body>
+
+</html>
